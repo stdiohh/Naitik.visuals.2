@@ -1,0 +1,594 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Naitik Pathak — Freelance Video Editor | naitik.visuals</title>
+  <meta name="description" content="Video editor for creators and brands. Short-form edits, reels, UGC-style ads, and YouTube videos that keep people watching. Explore sample works, workflow, and get in touch.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 100 100%27%3E%3Ctext y=%27.9em%27 font-size=%2790%27%3E%F0%9F%8E%AC%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Ubuntu:wght@400;500&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=block" rel="stylesheet">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body class="gate-locked">
+  <a href="#main-content" class="skip-link">Skip to content</a>
+
+  <!-- Entry Gate: pure website palette with just the Enter button -->
+  <div id="entry-gate" class="entry-gate" role="dialog" aria-modal="true" aria-label="Enter portfolio">
+    <button id="enter-btn" type="button" class="enter-btn">
+      <span>Enter</span>
+      <span class="enter-btn-ring" aria-hidden="true"></span>
+    </button>
+  </div>
+
+  <!-- Live Build Overlay: wireframe ghost boxes + 6 Arch Linux cursors -->
+  <div id="cursor-stage" class="cursor-stage" aria-hidden="true">
+    <div id="ghost-layer" class="ghost-layer"></div>
+    <div id="cursor-layer" class="cursor-layer"></div>
+    <div id="ripple-layer" class="ripple-layer"></div>
+  </div>
+
+  <div class="site-shell" id="site-shell">
+    <!-- Top Navigation -->
+    <header class="site-header" data-anim="header" data-build="slide-down" data-build-group="hero" data-build-priority="1">
+      <div class="container header-inner">
+        <a href="#top" class="brand" data-build="pop" data-build-group="hero" data-build-priority="2">
+          <span class="brand-mark" aria-hidden="true">
+            <span class="material-symbols-outlined">movie</span>
+          </span>
+          <span class="brand-name">Naitik Pathak</span>
+        </a>
+
+        <nav aria-label="Primary navigation" class="primary-nav" data-build="pop" data-build-group="hero" data-build-priority="3">
+          <a href="#work" class="nav-link">Sample Works</a>
+          <a href="#about" class="nav-link">Editor</a>
+          <a href="#process" class="nav-link">Process</a>
+          <a href="#contact" class="nav-link">Contact</a>
+        </nav>
+
+        <div class="header-actions" data-build="pop" data-build-group="hero" data-build-priority="4">
+          <span class="header-tag">NAITIK.VISUALS</span>
+          <a href="#contact" class="btn-primary header-cta">Hire me</a>
+          <button
+            id="mobile-menu-btn"
+            type="button"
+            class="btn-icon mobile-menu-btn"
+            aria-label="Toggle navigation menu"
+            aria-expanded="false"
+            aria-controls="mobile-nav"
+          >
+            <span class="material-symbols-outlined" aria-hidden="true">menu</span>
+          </button>
+        </div>
+      </div>
+
+      <nav id="mobile-nav" class="mobile-nav" aria-label="Mobile navigation" hidden>
+        <div class="mobile-nav-list">
+          <a href="#work" class="mobile-nav-link">
+            <span>Sample Works</span>
+            <span class="material-symbols-outlined" aria-hidden="true">arrow_forward</span>
+          </a>
+          <a href="#about" class="mobile-nav-link">
+            <span>Editor Introduction</span>
+            <span class="material-symbols-outlined" aria-hidden="true">arrow_forward</span>
+          </a>
+          <a href="#process" class="mobile-nav-link">
+            <span>How We Work</span>
+            <span class="material-symbols-outlined" aria-hidden="true">arrow_forward</span>
+          </a>
+          <a href="#contact" class="mobile-nav-link">
+            <span>Contact</span>
+            <span class="material-symbols-outlined" aria-hidden="true">arrow_forward</span>
+          </a>
+          <a href="#contact" class="btn-primary mobile-nav-cta">Hire me</a>
+        </div>
+      </nav>
+    </header>
+
+    <main id="main-content">
+      <!-- Hero: Event Horizon -->
+      <section id="top" class="hero">
+        <div class="hero-backdrop" data-anim="hero-backdrop" data-build="curtain-right" data-build-group="hero" data-build-priority="2" aria-hidden="true">
+          <img src="./assets/hero-horizon.jpg" alt="">
+          <div class="hero-scrim-h"></div>
+          <div class="hero-scrim-v"></div>
+        </div>
+
+        <div class="container hero-inner">
+          <div class="hero-content" data-anim="hero-copy">
+            <span class="status-pill" data-build="box" data-build-group="hero" data-build-priority="3">
+              <span class="material-symbols-outlined" aria-hidden="true">videocam</span>
+              <span>Freelance Video Editor · naitik.visuals</span>
+            </span>
+
+            <h1 class="hero-title" data-build="box" data-build-group="hero" data-build-priority="4">Edits that keep people watching.</h1>
+
+            <p class="body-lg hero-copy" data-build="box" data-build-group="hero" data-build-priority="5">
+              I'm Naitik Pathak — a video editor for creators and brands. Short-form edits, reels, and UGC-style ads cut for pacing, clarity, and retention.
+            </p>
+
+            <div class="hero-ctas" data-build="box" data-build-group="hero" data-build-priority="6">
+              <a href="#work" class="btn-primary">
+                <span class="material-symbols-outlined" aria-hidden="true">play_arrow</span>
+                <span>Watch my work</span>
+              </a>
+              <a href="#contact" class="btn-secondary">
+                <span>Start a project</span>
+              </a>
+            </div>
+
+            <div class="hero-strip" data-build="box" data-build-group="hero" data-build-priority="7">
+              <div class="hero-metric">
+                <span class="hero-metric-value tabular">9:16 · 16:9</span>
+                <span class="label-muted">Delivery formats</span>
+              </div>
+              <div class="hero-metric">
+                <span class="hero-metric-value accent tabular">3 Steps</span>
+                <span class="label-muted">Brief to final cut</span>
+              </div>
+              <div class="hero-metric">
+                <span class="hero-metric-value accent">Direct</span>
+                <span class="label-muted">Creator &amp; brand focus</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Sample Works -->
+      <section id="work" class="section-band">
+        <div class="container">
+          <div class="section-header split">
+            <div class="section-heading-group" data-build="box">
+              <span class="eyebrow">Sample Works · Recent Cuts</span>
+              <h2 class="section-title">Reels, shorts &amp; long-form edits.</h2>
+              <p class="body-md">Play any sample directly below — starting one automatically pauses the others — or open the cinema view for a closer look.</p>
+            </div>
+
+            <div class="filter-group" role="group" aria-label="Filter sample works by format" data-build="pop">
+              <button type="button" class="filter-chip" data-filter="all" aria-pressed="true">All Cuts (3)</button>
+              <button type="button" class="filter-chip" data-filter="reel" aria-pressed="false">Reels (9:16)</button>
+              <button type="button" class="filter-chip" data-filter="long" aria-pressed="false">Long-form (16:9)</button>
+            </div>
+          </div>
+
+          <div class="works-grid" id="works-grid">
+            <!-- Reel 1 -->
+            <article class="work-card" data-category="reel" data-anim="work-card" data-build="card">
+              <div class="work-card-top">
+                <div class="video-frame portrait">
+                  <video
+                    controls
+                    playsinline
+                    preload="metadata"
+                    aria-label="Sample Reel 1 by Naitik Pathak"
+                    src="https://stdiohh.github.io/naitik.visuals/reel1.mp4#t=0.1"
+                  ></video>
+                </div>
+
+                <div class="work-meta">
+                  <span class="eyebrow">Short-form Reel · 9:16</span>
+                  <span class="label-muted tabular">Cut 01</span>
+                </div>
+
+                <h3 class="card-title">Sample Reel 01</h3>
+                <p class="body-md">Tight vertical pacing, clean cuts, and a first-second hook built to hold attention on Reels and Shorts.</p>
+              </div>
+
+              <div class="work-card-footer">
+                <span class="eyebrow">Vertical · MP4</span>
+                <button type="button" class="link-action" onclick="openCutModal('reel1')">
+                  <span>Expand cut</span>
+                  <span class="material-symbols-outlined" aria-hidden="true">open_in_full</span>
+                </button>
+              </div>
+            </article>
+
+            <!-- Reel 2 -->
+            <article class="work-card" data-category="reel" data-anim="work-card" data-build="card">
+              <div class="work-card-top">
+                <div class="video-frame portrait">
+                  <video
+                    controls
+                    playsinline
+                    preload="metadata"
+                    aria-label="Sample Reel 2 by Naitik Pathak"
+                    src="https://stdiohh.github.io/naitik.visuals/reel2.mp4#t=0.1"
+                  ></video>
+                </div>
+
+                <div class="work-meta">
+                  <span class="eyebrow">Short-form Reel · 9:16</span>
+                  <span class="label-muted tabular">Cut 02</span>
+                </div>
+
+                <h3 class="card-title">Sample Reel 02</h3>
+                <p class="body-md">Natural creator-feel editing rhythm suited for UGC-style ads, brand reels, and high-retention vertical feeds.</p>
+              </div>
+
+              <div class="work-card-footer">
+                <span class="eyebrow">Vertical · MP4</span>
+                <button type="button" class="link-action" onclick="openCutModal('reel2')">
+                  <span>Expand cut</span>
+                  <span class="material-symbols-outlined" aria-hidden="true">open_in_full</span>
+                </button>
+              </div>
+            </article>
+
+            <!-- Long-form Video -->
+            <article class="work-card featured-wide" data-category="long" data-anim="work-card" data-build="card">
+              <div class="work-card-top">
+                <div class="video-frame landscape">
+                  <video
+                    controls
+                    playsinline
+                    preload="metadata"
+                    aria-label="Long-form sample video by Naitik Pathak"
+                    src="https://stdiohh.github.io/naitik.visuals/long.mp4#t=0.1"
+                  ></video>
+                </div>
+
+                <div class="work-meta">
+                  <span class="eyebrow">Long-form Video · 16:9</span>
+                  <span class="label-muted tabular">Cut 03</span>
+                </div>
+
+                <h3 class="card-title">Long-Form Feature Cut</h3>
+                <p class="body-md">Structured YouTube-style editing with deliberate b-roll layering, readable captions, and clean audio balance.</p>
+              </div>
+
+              <div class="work-card-footer">
+                <span class="eyebrow">Widescreen · MP4</span>
+                <button type="button" class="link-action" onclick="openCutModal('long')">
+                  <span>Expand cut</span>
+                  <span class="material-symbols-outlined" aria-hidden="true">open_in_full</span>
+                </button>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Editor's Introduction & What I Edit -->
+      <section id="about" class="section-band section-surface-lowest">
+        <div class="container">
+          <div class="section-header">
+            <div class="section-heading-group" data-build="box">
+              <span class="eyebrow">Editor's Introduction</span>
+              <h2 class="section-title">Meet Naitik Pathak — and what I edit.</h2>
+              <p class="body-md">Every cut is built around one goal: keeping real viewers watching from the first second to the final call to action.</p>
+            </div>
+          </div>
+
+          <div class="about-grid">
+            <!-- Editor Profile Card -->
+            <article class="editor-card" data-anim="about-panel" data-build="card">
+              <div class="editor-identity">
+                <div class="editor-name-row">
+                  <h3 class="editor-name">Naitik Pathak</h3>
+                  <span class="handle-tag">
+                    <span class="material-symbols-outlined" aria-hidden="true">alternate_email</span>
+                    <span>naitik.visuals</span>
+                  </span>
+                </div>
+                <span class="eyebrow">Freelance Video Editor</span>
+              </div>
+
+              <p class="body-md">
+                I work directly with creators and brands to turn raw footage into crisp short-form edits, reels, UGC-style ads, and structured YouTube videos. No bloated agency handoffs — you share the brief and clips, review a real first cut fast, and get final files ready to publish.
+              </p>
+
+              <!-- Editorial timeline visual nod (from naitik.visuals) -->
+              <div class="mini-timeline" data-anim="timeline-preview" data-build="timeline" aria-hidden="true">
+                <div class="mini-timeline-head tabular">
+                  <span>00:00:00</span>
+                  <span>EDIT / 01</span>
+                  <span>00:01:30</span>
+                </div>
+                <div class="timeline-track">
+                  <span class="timeline-clip lime" style="flex: 2.6;"></span>
+                  <span class="timeline-clip slate" style="flex: 1.5;"></span>
+                  <span class="timeline-clip" style="flex: 2;"></span>
+                  <span class="timeline-clip slate" style="flex: 2.4;"></span>
+                  <span class="timeline-clip lime" style="flex: 3.1;"></span>
+                </div>
+                <div class="timeline-track">
+                  <span class="timeline-clip slate" style="flex: 3.8;"></span>
+                  <span class="timeline-clip" style="flex: 1.6;"></span>
+                  <span class="timeline-clip lime" style="flex: 2.5;"></span>
+                  <span class="timeline-clip" style="flex: 4.1;"></span>
+                </div>
+                <div class="timeline-playhead"></div>
+              </div>
+
+              <div class="editor-facts">
+                <div class="fact-item">
+                  <span class="label-muted">Works with</span>
+                  <span class="fact-value">Creators &amp; Brands</span>
+                </div>
+                <div class="fact-item">
+                  <span class="label-muted">Formats</span>
+                  <span class="fact-value">9:16 &amp; 16:9</span>
+                </div>
+                <div class="fact-item">
+                  <span class="label-muted">Focus</span>
+                  <span class="fact-value">Retention &amp; Pacing</span>
+                </div>
+                <div class="fact-item">
+                  <span class="label-muted">Direct email</span>
+                  <a href="mailto:notstdio.h@gmail.com" class="fact-value" style="color: var(--primary);">notstdio.h@gmail.com</a>
+                </div>
+              </div>
+            </article>
+
+            <!-- What I Edit (exact 4 services from live site) -->
+            <div class="services-wrap">
+              <div class="services-grid">
+                <article class="service-card" data-anim="service-card" data-build="card">
+                  <div class="service-head">
+                    <span class="service-icon" aria-hidden="true">
+                      <span class="material-symbols-outlined">smartphone</span>
+                    </span>
+                    <span class="eyebrow">Short-form</span>
+                  </div>
+                  <h3 class="card-title">Reels and Shorts</h3>
+                  <p class="body-md">Tight pacing, clean cuts and hooks in the first second.</p>
+                </article>
+
+                <article class="service-card" data-anim="service-card" data-build="card">
+                  <div class="service-head">
+                    <span class="service-icon" aria-hidden="true">
+                      <span class="material-symbols-outlined">campaign</span>
+                    </span>
+                    <span class="eyebrow">Ad creative</span>
+                  </div>
+                  <h3 class="card-title">UGC-style ads</h3>
+                  <p class="body-md">Natural, creator-feel edits made to sell.</p>
+                </article>
+
+                <article class="service-card" data-anim="service-card" data-build="card">
+                  <div class="service-head">
+                    <span class="service-icon" aria-hidden="true">
+                      <span class="material-symbols-outlined">smart_display</span>
+                    </span>
+                    <span class="eyebrow">Long-form</span>
+                  </div>
+                  <h3 class="card-title">YouTube videos</h3>
+                  <p class="body-md">Long-form edits with structure, b-roll and clear audio.</p>
+                </article>
+
+                <article class="service-card" data-anim="service-card" data-build="card">
+                  <div class="service-head">
+                    <span class="service-icon" aria-hidden="true">
+                      <span class="material-symbols-outlined">subtitles</span>
+                    </span>
+                    <span class="eyebrow">Finishing</span>
+                  </div>
+                  <h3 class="card-title">Captions and sound</h3>
+                  <p class="body-md">Readable subtitles, music and sound design that fit the cut.</p>
+                </article>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Work Process ("How we work") -->
+      <section id="process" class="section-band">
+        <div class="container process-layout">
+          <div class="section-header" style="margin-bottom: 0;">
+            <div class="section-heading-group" data-build="box">
+              <span class="eyebrow">Work Process · How We Work</span>
+              <h2 class="section-title">From raw clips to final delivery in three steps.</h2>
+              <p class="body-md">A simple, direct workflow built so you see real progress quickly and get files ready to post.</p>
+            </div>
+          </div>
+
+          <div class="process-rail-wrap" data-anim="process-rail">
+            <div class="process-track-line" aria-hidden="true" data-build="rail">
+              <div class="process-track-fill" id="process-track-fill"></div>
+            </div>
+
+            <article class="process-step is-active" data-anim="process-step" data-build="card">
+              <span class="step-marker" aria-hidden="true"></span>
+              <div class="step-head">
+                <span class="step-num tabular">STEP 01</span>
+                <span class="material-symbols-outlined" style="color: var(--secondary);" aria-hidden="true">upload_file</span>
+              </div>
+              <h3 class="card-title">Send footage and a brief</h3>
+              <p class="body-md">Share the raw clips and what the video needs to do.</p>
+              <div class="step-detail-list">
+                <div class="step-detail-item">
+                  <span class="material-symbols-outlined" aria-hidden="true">check_circle</span>
+                  <span>Raw clips, links &amp; references</span>
+                </div>
+                <div class="step-detail-item">
+                  <span class="material-symbols-outlined" aria-hidden="true">check_circle</span>
+                  <span>Platform goal &amp; target format</span>
+                </div>
+              </div>
+            </article>
+
+            <article class="process-step" data-anim="process-step" data-build="card">
+              <span class="step-marker" aria-hidden="true"></span>
+              <div class="step-head">
+                <span class="step-num tabular">STEP 02</span>
+                <span class="material-symbols-outlined" style="color: var(--secondary);" aria-hidden="true">movie_edit</span>
+              </div>
+              <h3 class="card-title">Get a first cut</h3>
+              <p class="body-md">You see a full edit quickly, so you can react to something real.</p>
+              <div class="step-detail-list">
+                <div class="step-detail-item">
+                  <span class="material-symbols-outlined" aria-hidden="true">check_circle</span>
+                  <span>Full pacing, hooks &amp; b-roll</span>
+                </div>
+                <div class="step-detail-item">
+                  <span class="material-symbols-outlined" aria-hidden="true">check_circle</span>
+                  <span>Draft captions, music &amp; sound</span>
+                </div>
+              </div>
+            </article>
+
+            <article class="process-step" data-anim="process-step" data-build="card">
+              <span class="step-marker" aria-hidden="true"></span>
+              <div class="step-head">
+                <span class="step-num tabular">STEP 03</span>
+                <span class="material-symbols-outlined" style="color: var(--secondary);" aria-hidden="true">task_alt</span>
+              </div>
+              <h3 class="card-title">Revise and receive final files</h3>
+              <p class="body-md">We fix what you want changed, then I deliver in the formats you need.</p>
+              <div class="step-detail-list">
+                <div class="step-detail-item">
+                  <span class="material-symbols-outlined" aria-hidden="true">check_circle</span>
+                  <span>Changes dialed in from your notes</span>
+                </div>
+                <div class="step-detail-item">
+                  <span class="material-symbols-outlined" aria-hidden="true">check_circle</span>
+                  <span>Ready-to-post 9:16 or 16:9 exports</span>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Contact Page Section -->
+      <section id="contact" class="section-band section-surface-lowest">
+        <div class="container">
+          <div class="contact-shell" data-anim="contact-panel" data-build="shell">
+            <div class="contact-info">
+              <div class="section-heading-group" data-build="box">
+                <span class="eyebrow">Contact · Book an Edit</span>
+                <h2 class="section-title">Have a video to edit?</h2>
+                <p class="body-md">Send over your footage details, the style you're going for, and where the video will be posted. Reach out directly by email or build your brief right here.</p>
+              </div>
+
+              <div class="contact-channel" data-build="box">
+                <span class="label-muted">Direct channel</span>
+                <div class="email-row">
+                  <a href="mailto:notstdio.h@gmail.com" class="email-link">notstdio.h@gmail.com</a>
+                  <button type="button" class="btn-pill-ghost" onclick="copyEditorEmail()">
+                    <span id="copy-icon" class="material-symbols-outlined" aria-hidden="true" style="font-size: 16px;">content_copy</span>
+                    <span id="copy-label">Copy Email</span>
+                  </button>
+                </div>
+              </div>
+
+              <div class="contact-signoff" data-build="box">
+                <span class="label-muted">Editor</span>
+                <span class="body-md" style="color: var(--on-surface); font-weight: 500;">Naitik Pathak, video editor</span>
+                <span class="body-md">Reels &amp; Shorts · UGC-style ads · YouTube videos · Captions &amp; sound</span>
+              </div>
+            </div>
+
+            <form id="brief-form" class="contact-form" onsubmit="handleBriefSubmit(event)" data-build="card">
+              <div class="form-block" data-build="pop">
+                <span class="label-muted">1. Select edit type</span>
+                <div class="chip-row">
+                  <button type="button" class="scope-chip" onclick="toggleScopeChip(this)" aria-pressed="true">Reels &amp; Shorts</button>
+                  <button type="button" class="scope-chip" onclick="toggleScopeChip(this)" aria-pressed="false">UGC-style Ad</button>
+                  <button type="button" class="scope-chip" onclick="toggleScopeChip(this)" aria-pressed="false">YouTube Video</button>
+                  <button type="button" class="scope-chip" onclick="toggleScopeChip(this)" aria-pressed="false">Captions &amp; Sound</button>
+                </div>
+              </div>
+
+              <div class="form-block" data-build="pop">
+                <span class="label-muted">2. Preferred format</span>
+                <div class="format-grid">
+                  <button type="button" class="format-btn" data-format="Vertical 9:16" onclick="selectFormat(this)" aria-pressed="true">Vertical 9:16</button>
+                  <button type="button" class="format-btn" data-format="Horizontal 16:9" onclick="selectFormat(this)" aria-pressed="false">Horizontal 16:9</button>
+                  <button type="button" class="format-btn" data-format="Both formats" onclick="selectFormat(this)" aria-pressed="false">Both formats</button>
+                </div>
+              </div>
+
+              <div class="input-grid" data-build="pop">
+                <label class="field">
+                  <span class="label-muted">Your name</span>
+                  <input id="client-name" type="text" required placeholder="Alex Rivera">
+                </label>
+                <label class="field">
+                  <span class="label-muted">Your email</span>
+                  <input id="client-email" type="email" required placeholder="alex@brand.com">
+                </label>
+              </div>
+
+              <label class="field" data-build="pop">
+                <span class="label-muted">Project brief &amp; footage link</span>
+                <textarea id="client-brief" placeholder="Share what the video needs to do, approximate length, deadline, or a link to raw clips."></textarea>
+              </label>
+
+              <div class="form-footer" data-build="pop">
+                <span id="form-status" class="form-status">Prepares a ready-to-send email to notstdio.h@gmail.com</span>
+                <button type="submit" class="btn-primary">
+                  <span>Send Brief</span>
+                  <span class="material-symbols-outlined" aria-hidden="true">arrow_forward</span>
+                </button>
+              </div>
+
+              <div id="draft-banner" class="draft-banner" hidden>
+                <span class="body-md" style="color: var(--on-surface);">Email app didn't open automatically?</span>
+                <div class="form-actions">
+                  <button type="button" id="copy-brief-btn" class="btn-pill-ghost" onclick="copyBriefDraft()">Copy Brief Text</button>
+                  <a id="open-mail-draft" href="mailto:notstdio.h@gmail.com" class="btn-secondary" style="padding: 7px 16px;">Open Mail App</a>
+                </div>
+              </div>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer" data-build="box">
+      <div class="container footer-inner">
+        <span class="label-muted tabular">© 2027 Naitik Pathak · naitik.visuals</span>
+        <div class="footer-links">
+          <a href="#work" class="footer-link">Sample Works</a>
+          <a href="#about" class="footer-link">Editor</a>
+          <a href="#process" class="footer-link">Process</a>
+          <a href="#contact" class="footer-link">Contact</a>
+          <button type="button" id="replay-intro-btn" class="footer-link footer-replay-btn">
+            <span class="material-symbols-outlined" aria-hidden="true" style="font-size: 14px;">replay</span>
+            <span>Replay Intro</span>
+          </button>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <!-- Cut Lightbox Modal -->
+  <div id="cut-modal" class="modal-backdrop" hidden onclick="if (event.target === this) closeCutModal();">
+    <div class="modal-dialog" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+      <div class="modal-header">
+        <div style="display: flex; flex-direction: column; gap: 4px;">
+          <span id="modal-tag" class="eyebrow">CUT BREAKDOWN</span>
+          <h3 id="modal-title" class="section-title" style="font-size: 28px; line-height: 34px;">Sample Cut</h3>
+        </div>
+        <button id="modal-close-btn" type="button" class="btn-icon" onclick="closeCutModal()" aria-label="Close video view">
+          <span class="material-symbols-outlined" aria-hidden="true">close</span>
+        </button>
+      </div>
+
+      <div id="modal-video-wrap" class="modal-video-wrap is-portrait">
+        <video id="modal-video" controls playsinline preload="metadata"></video>
+      </div>
+
+      <p id="modal-desc" class="body-md"></p>
+
+      <div class="modal-footer">
+        <span id="modal-meta" class="eyebrow tabular"></span>
+        <a href="#contact" class="btn-primary" onclick="bookSimilarCut()">
+          <span>Request similar edit</span>
+          <span class="material-symbols-outlined" aria-hidden="true">arrow_forward</span>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <script src="./script.js"></script>
+  <script src="./cursors.js"></script>
+</body>
+</html>
